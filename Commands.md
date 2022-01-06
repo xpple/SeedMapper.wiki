@@ -1,5 +1,5 @@
 SeedMapper has the following commands (in alphabetical order):
-- [`/seedmapper:clearscreen`](url)
+- [`/seedmapper:clearscreen`](/Commands/clearscreen)
 - [`/seedmapper:config`](url)
 - [`/seedmapper:highlight`](url)
 - [`/seedmapper:locate`](url)
