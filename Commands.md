@@ -1,25 +1,29 @@
 SeedMapper has the following commands (in alphabetical order):
-- [`/seedmapper:clearscreen`](#clearscreen)
-- [`/seedmapper:config`](#config)
-- [`/seedmapper:highlight`](#highlight)
-- [`/seedmapper:locate`](#locate)
-- [`/seedmapper:seedoverlay`](#seedoverlay)
-- [`/seedmapper:source`](#source)
-- [`/seedmapper:terrainversion`](#terrainversion)
+- [`/sm:clearscreen`](#clearscreen)
+- [`/sm:config`](#config)
+- [`/sm:highlight`](#highlight)
+- [`/sm:locate`](#locate)
+- [`/sm:seedoverlay`](#seedoverlay)
+- [`/sm:source`](#source)
+- [`/sm:terrainversion`](#terrainversion)
 
 Click the command for more details.
 
 ## ClearScreen
-### Syntax Tree
-`/seedmapper:clearscreen`
-### Alias
-`/seedmapper:clear`
-### Use
+Usage:
+```
+/sm:clearscreen
+```
+Alias:
+```
+/sm:clear
+```
+
 
 ## Config
-### Syntax Tree
+Usage
 ```
-/seedmapper:config
+/sm:config
 ├── automate
 │   ├── get
 │   ├── set
