@@ -97,7 +97,9 @@ Usage:
 ├─ in
 │  ├─ <dimension>
 ├─ versioned
-   ├─ <version>
+│  ├─ <version>
+├─ seeded
+   ├─ <seed>
 ```
 ## TerrainVersion
 Usage:
