@@ -1,14 +1,24 @@
 SeedMapper has the following commands (in alphabetical order):
-- [`/sm:clearscreen`](#clearscreen)
+- [`/sm:checkseed`](#checkseed) - `/sm:seed`
+- [`/sm:clearscreen`](#clearscreen) - `/sm:clear`
 - [`/sm:config`](#config)
 - [`/sm:highlight`](#highlight)
 - [`/sm:locate`](#locate)
-- [`/sm:seedoverlay`](#seedoverlay)
+- [`/sm:seedoverlay`](#seedoverlay) - `/sm:overlay`
 - [`/sm:source`](#source)
 - [`/sm:terrainversion`](#terrainversion)
 
 Click the command for more details.
 
+## CheckSeed
+Usage:
+```
+/sm:checkseed
+```
+Alias:
+```
+/sm:seed
+```
 ## ClearScreen
 Usage:
 ```
@@ -19,60 +29,67 @@ Alias:
 /sm:clear
 ```
 ## Config
-Usage
+Usage:
 ```
 /sm:config
-├─ automate
-│  ├─ set
-│  │  ├─ <bool>
+├─ IgnoredBlocks
 │  ├─ get
-│  ├─ toggle
-├─ seed
-│  ├─ set
-│  │  ├─ <seed>
+│  ├─ add
+│  │  └─ <value>
+│  └─ remove
+│     └─ <value>
+├─ AutoOverlay
 │  ├─ get
-├─ seeds
+│  └─ set
+│     └─ <value>
+├─ Seed
+│  ├─ get
+│  └─ set
+│     └─ <value>
+├─ SeedResolutionOrder
+│  ├─ get
+│  └─ set
+│     └─ <value>
+├─ SavedSeeds
+│  ├─ get
 │  ├─ add
-│  │  ├─ <seed>
-│  ├─ remove
-│     ├─ <key>
-├─ ignored
-│  ├─ add
-│  │  ├─ <block>
-│  ├─ remove
-│  │  ├─ <block>
-│  ├─ list
-├─ colors
-   ├─ add
-   │  ├─ <block>
-   │     ├─ <color>
-   ├─ remove
-   │  ├─ <block>
-   ├─ list
+│  │  └─ <value>
+│  └─ remove
+│     └─ <value>
+└─ BlockColours
+   ├─ get
+   ├─ put
+   │  └─ <key>
+   │     └─ <value>
+   └─ remove
+      └─ <value>
 ```
 ## Highlight
 Usage:
 ```
 /sm:highlight
 ├─ block
-   ├─ <block>
-      ├─ <range>
+│  └─ <block>
+│     └─ <range>
+└─ feature
+   └─ slimechunk
+      └─ <range>
 ```
 ## Locate
 Usage:
 ```
 /sm:locate
 ├─ biome
-│  ├─ <biome>
+│  └─ <biome>
 ├─ feature
 │  ├─ structure
-│  │  ├─ <structure>
+│  │  └─ <structure>
 │  ├─ decorator
-│  │  ├─ <decorator>
-│  ├─ slimechunk
-├─ loot
-   ├─ <amount>
-      ├─ <item>
+│  │  └─ <decorator>
+│  └─ slimechunk
+└─ loot
+   └─ <amount>
+      └─ <item>
 ```
 ## SeedOverlay
 Usage:
@@ -89,17 +106,17 @@ Usage:
 /sm:source
 ├─ run
 ├─ as
-│  ├─ <entity>
-├─ positioned
-│  ├─ <pos>
+│  └─ <entity>
+├─ positione
+│  └─ <pos>
 ├─ rotated
-│  ├─ <rot>
+│  └─ <rot>
 ├─ in
-│  ├─ <dimension>
+│  └─ <dimension>
 ├─ versioned
-│  ├─ <version>
-├─ seeded
-   ├─ <seed>
+│  └─ <version>
+└─ seeded
+   └─ <seed>
 ```
 ## TerrainVersion
 Usage:
