@@ -107,7 +107,7 @@ Usage:
 ├─ run
 ├─ as
 │  └─ <entity>
-├─ positione
+├─ positioned
 │  └─ <pos>
 ├─ rotated
 │  └─ <rot>
