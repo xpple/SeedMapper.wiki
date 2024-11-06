@@ -1,37 +1,17 @@
 SeedMapper has the following commands (in alphabetical order):
-- [`/sm:checkseed`](#checkseed) - `/sm:seed`
-- [`/sm:clearscreen`](#clearscreen) - `/sm:clear`
-- [`/sm:config`](#config)
-- [`/sm:highlight`](#highlight)
-- [`/sm:locate`](#locate)
-- [`/sm:seedoverlay`](#seedoverlay) - `/sm:overlay`
-- [`/sm:source`](#source)
-- [`/sm:terrainversion`](#terrainversion)
+- [`/sm:checkseed`](Commands#checkseed)
+- [`/sm:clearscreen`](Commands#clearscreen) [legacy only]
+- [`/sm:highlight`](Commands#highlight) [legacy only]
+- [`/sm:locate`](Commands#locate)
+- [`/sm:seedoverlay`](Commands#seedoverlay) [legacy only]
+- [`/sm:source`](Commands#source)
+- [`/sm:terrainversion`](Commands#terrainversion) [legacy only]
 
-Click the command for more details.
+Click the command for more details. The legacy commands only work in major version `1.0.0`.
 
-## CheckSeed
-Usage:
+SeedMapper's config can be changed by the external command `/cconfig seedmapper`:
 ```
-/sm:checkseed
-```
-Alias:
-```
-/sm:seed
-```
-## ClearScreen
-Usage:
-```
-/sm:clearscreen
-```
-Alias:
-```
-/sm:clear
-```
-## Config
-Usage:
-```
-/sm:config
+/cconfig seedmapper
 ├─ IgnoredBlocks
 │  ├─ get
 │  ├─ add
@@ -64,6 +44,21 @@ Usage:
    └─ remove
       └─ <value>
 ```
+
+## CheckSeed
+Usage:
+```
+/sm:checkseed
+```
+Check the seed SeedMapper is currently using.
+
+## ClearScreen
+Usage:
+```
+/sm:clearscreen
+```
+Clear all renders from the screen.
+
 ## Highlight
 Usage:
 ```
@@ -75,6 +70,8 @@ Usage:
    └─ slimechunk
       └─ <range>
 ```
+Highlight certain blocks or regions around you.
+
 ## Locate
 Usage:
 ```
@@ -84,22 +81,23 @@ Usage:
 ├─ feature
 │  ├─ structure
 │  │  └─ <structure>
-│  ├─ decorator
+│  ├─ stronghold
+│  ├─ decorator [legacy only]
 │  │  └─ <decorator>
 │  └─ slimechunk
-└─ loot
+└─ loot [legacy only]
    └─ <amount>
       └─ <item>
 ```
+Locate biomes, features or loot closest to you.
+
 ## SeedOverlay
 Usage:
 ```
 /sm:seedoverlay
 ```
-Alias:
-```
-/sm:overlay
-```
+Compare the current terrain with the original natural terrain of the world.
+
 ## Source
 Usage:
 ```
@@ -118,8 +116,11 @@ Usage:
 └─ seeded
    └─ <seed>
 ```
+Change the source from which you execute the commands.
+
 ## TerrainVersion
 Usage:
 ```
 /sm:terrainversion
 ```
+Determine the terrain version of the terrain.
