@@ -81,6 +81,7 @@ Usage:
 ├─ feature
 │  ├─ structure
 │  │  └─ <structure>
+│  │     └─ <variantdata>
 │  ├─ stronghold
 │  ├─ decorator [legacy only]
 │  │  └─ <decorator>
