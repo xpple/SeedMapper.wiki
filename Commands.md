@@ -1,49 +1,21 @@
 SeedMapper has the following commands (in alphabetical order):
+- [`/sm:buildinfo`](Commands#buildinfo)
 - [`/sm:checkseed`](Commands#checkseed)
-- [`/sm:clearscreen`](Commands#clearscreen) [legacy only]
-- [`/sm:highlight`](Commands#highlight) [legacy only]
+- [`/sm:clear`](Commands#clear)
+- [`/sm:config`](Commands#config)
+- [`/sm:discord`](Commands#discord)
+- [`/sm:highlight`](Commands#highlight)
 - [`/sm:locate`](Commands#locate)
-- [`/sm:seedoverlay`](Commands#seedoverlay) [legacy only]
+- [`/sm:seedmap`](Commands#seedmap)
 - [`/sm:source`](Commands#source)
-- [`/sm:terrainversion`](Commands#terrainversion) [legacy only]
+- [`/sm:stoptask`](Commands#stoptask)
 
-Click the command for more details. The legacy commands only work in major version `1.0.0`.
-
-SeedMapper's config can be changed by the external command `/cconfig seedmapper`:
+## BuildInfo
+Usage:
 ```
-/cconfig seedmapper
-├─ IgnoredBlocks
-│  ├─ get
-│  ├─ add
-│  │  └─ <value>
-│  └─ remove
-│     └─ <value>
-├─ AutoOverlay
-│  ├─ get
-│  └─ set
-│     └─ <value>
-├─ Seed
-│  ├─ get
-│  └─ set
-│     └─ <value>
-├─ SeedResolutionOrder
-│  ├─ get
-│  └─ set
-│     └─ <value>
-├─ SavedSeeds
-│  ├─ get
-│  ├─ add
-│  │  └─ <value>
-│  └─ remove
-│     └─ <value>
-└─ BlockColours
-   ├─ get
-   ├─ put
-   │  └─ <key>
-   │     └─ <value>
-   └─ remove
-      └─ <value>
+/sm:buildinfo
 ```
+Check the version of SeedMapper that is currently being used.
 
 ## CheckSeed
 Usage:
@@ -52,12 +24,66 @@ Usage:
 ```
 Check the seed SeedMapper is currently using.
 
-## ClearScreen
+## Clear
 Usage:
 ```
-/sm:clearscreen
+/sm:clear
 ```
 Clear all renders from the screen.
+
+## Config
+Usage:
+```
+/sm:config
+├─ PixelsPerBiome
+│  ├─ get
+│  ├─ reset
+│  └─ set
+│     └─ <value>
+├─ Seed
+│  ├─ get
+│  ├─ reset
+│  └─ set
+│     └─ <value>
+├─ SeedResolutionOrder
+│  ├─ get
+│  ├─ reset
+│  └─ set
+│     └─ <value>
+├─ SeedMapThreads
+│  ├─ get
+│  ├─ reset
+│  └─ set
+│     └─ <value>
+├─ SavedSeeds
+│  ├─ get
+│  ├─ reset
+│  ├─ add
+│  │  └─ <value>
+│  └─ remove
+│     └─ <value>
+├─ OreAirCheck
+│  ├─ get
+│  ├─ reset
+│  ├─ comment
+│  └─ set
+│     └─ <value>
+└─ ToggledFeatures
+   ├─ get
+   ├─ reset
+   ├─ add
+   │  └─ <value>
+   └─ remove
+      └─ <value>
+```
+Change SeedMapper's configuration settings.
+
+## Discord
+Usage:
+```
+/sm:discord
+```
+Sends the link to [my Discord server](https://discord.xpple.dev/).
 
 ## Highlight
 Usage:
@@ -65,10 +91,9 @@ Usage:
 /sm:highlight
 ├─ block
 │  └─ <block>
-│     └─ <range>
-└─ feature
-   └─ slimechunk
-      └─ <range>
+│     └─ <chunks>
+└─ orevein
+   └─ <chunks>
 ```
 Highlight certain blocks or regions around you.
 
@@ -79,25 +104,24 @@ Usage:
 ├─ biome
 │  └─ <biome>
 ├─ feature
-│  ├─ structure
-│  │  └─ <structure>
-│  │     └─ <variantdata>
-│  ├─ stronghold
-│  ├─ decorator [legacy only]
-│  │  └─ <decorator>
-│  └─ slimechunk
-└─ loot [legacy only]
-   └─ <amount>
-      └─ <item>
+│  ├─ <structure>
+│  │  └─ <variantdata>
+│  └─ stronghold
+├─ loot
+│  └─ <amount>
+│     └─ <item>
+├─ slimechunk
+├─ spawn
+└─ orevein
 ```
-Locate biomes, features or loot closest to you.
+Locate biomes, features, loot and more closest to you.
 
-## SeedOverlay
+## SeedMap
 Usage:
 ```
-/sm:seedoverlay
+/sm:seedmap
 ```
-Compare the current terrain with the original natural terrain of the world.
+Open an explorable seed map.
 
 ## Source
 Usage:
@@ -117,11 +141,5 @@ Usage:
 └─ seeded
    └─ <seed>
 ```
-Change the source from which you execute the commands.
+Change the source from which you execute the command.
 
-## TerrainVersion
-Usage:
-```
-/sm:terrainversion
-```
-Determine the terrain version of the terrain.
