@@ -143,3 +143,9 @@ Usage:
 ```
 Change the source from which you execute the command.
 
+## StopTask
+Usage:
+```
+/sm:stoptask
+```
+Stop the task that is currently being executed in the background.
